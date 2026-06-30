@@ -1,0 +1,75 @@
+:root{
+  --bg:#f5f2ec;
+  --bg-grad: radial-gradient(1200px 600px at 100% -10%, #fbece1 0%, transparent 60%),
+             radial-gradient(900px 500px at -10% 110%, #eaf2ec 0%, transparent 55%);
+  --surface:#ffffff;
+  --surface-alt:#faf7f2;
+  --border:#e8e0d3;
+  --ink:#2b2622;
+  --ink-soft:#73685c;
+  --ink-faint:#aa9d8c;
+  --accent:#8a4430;
+  --accent-dark:#5c2c22;
+  --accent-light:#c9632e;
+  --accent-soft:#f3e3da;
+  --green:#3c7a5a;
+  --green-bg:#e3f1e8;
+  --red:#b8453a;
+  --red-bg:#fbe7e4;
+  --yellow:#b8862e;
+  --yellow-bg:#faf0dd;
+  --blue:#3a6ea8;
+  --blue-bg:#e4edf7;
+  --radius:18px;
+  --radius-sm:10px;
+  --shadow-sm:0 1px 3px rgba(43,38,34,0.06);
+  --shadow:0 8px 24px rgba(60,45,30,0.08);
+  --shadow-lg:0 24px 60px rgba(60,45,30,0.18);
+  --font-display:'Fraunces', Georgia, serif;
+  --font-body:'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+*{box-sizing:border-box;}
+html,body,#root{height:100%;}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  background:var(--bg);
+  background-image:var(--bg-grad);
+  background-attachment:fixed;
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:var(--font-display);margin:0;}
+p{margin:0;}
+button{font-family:inherit;}
+::-webkit-scrollbar{width:10px;height:10px;}
+::-webkit-scrollbar-thumb{background:#ddd1bd;border-radius:8px;}
+::-webkit-scrollbar-thumb:hover{background:#cdbd9f;}
+::-webkit-scrollbar-track{background:transparent;}
+
+.btn{
+  border:none;border-radius:12px;padding:11px 20px;font-size:13.5px;font-weight:700;
+  cursor:pointer;display:inline-flex;align-items:center;gap:8px;
+  font-family:inherit;letter-spacing:.1px;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--accent-light),var(--accent));
+  color:#fff;
+  box-shadow:0 6px 18px rgba(138,68,48,.32);
+}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1px solid var(--border);}
+.btn-sm{padding:8px 13px;font-size:12.5px;}
+.btn-danger{background:var(--red-bg);color:var(--red);}
+
+.glass{
+  background:rgba(255,255,255,0.7);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+
+.tag{
+  font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:7px;
+  background:var(--surface-alt);color:var(--ink-soft);border:1px solid var(--border);
+  text-transform:uppercase;letter-spacing:.4px;
+}
